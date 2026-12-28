@@ -1,6 +1,6 @@
 <div align="center">
 
-<img alt="Archive Header Banner" src="%E0%B9%84%E0%B8%A1%E0%B9%88%E0%B8%A1%E0%B8%B5%E0%B8%8A%E0%B8%B7%E0%B9%88%E0%B8%AD%20882_20261228181259.png" width="300">
+<img alt="Archive Header Banner" src="%E0%B9%84%E0%B8%A1%E0%B9%88%E0%B8%A1%E0%B8%B5%E0%B8%8A%E0%B8%B7%E0%B9%88%E0%B8%AD%20882_20261228181259.png" width="900">
 
 <br><br>
 
